@@ -28,6 +28,8 @@ python recipes/expiring_federal_contracts.py 541512   # any 6 digit NAICS code
 
 No key is needed to describe a list or read its 10 newest rows.
 
+TypeScript (Node 18+): `npx tsx typescript/specstreamData.ts /data/tenders` does the same with `describe`, `sample` and `rows`.
+
 ## The whole list, in code
 
 ```python

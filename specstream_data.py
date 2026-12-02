@@ -16,6 +16,7 @@ from __future__ import annotations
 import io
 import json
 import os
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -50,7 +51,12 @@ def rows(page: str, max_cents: int, since: str = "", limit: int = 100, new_only:
         return json.loads(_get("/v1/data/lists/rows", params, key))
     frames, spent, cursor = [], 0, ""
     while True:
-        reply = json.loads(_get("/v1/data/lists/rows", {**params, "max_cents": max_cents - spent, "cursor": cursor}, key))
+        try:
+            reply = json.loads(_get("/v1/data/lists/rows", {**params, "max_cents": max_cents - spent, "cursor": cursor}, key))
+        except urllib.error.HTTPError as error:
+            if error.code != 402 or not frames:  # 402: the next page costs more than what is left of max_cents
+                raise
+            break
         data = reply["rows"]
         if data:
             frames.append(pd.DataFrame(data, columns=None if isinstance(data[0], dict) else reply["columns"]))
@@ -58,4 +64,4 @@ def rows(page: str, max_cents: int, since: str = "", limit: int = 100, new_only:
         cursor = reply.get("next_cursor")
         if not cursor or spent >= max_cents:
             break
-    return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=reply["columns"])
+    return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=describe(page)["columns"])
