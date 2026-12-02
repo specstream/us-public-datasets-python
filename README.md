@@ -43,7 +43,7 @@ rows("/data/tenders", since="2026-11-01", max_cents=500)   # rows up to $5, curs
 
 ## Any other list
 
-Describe what you need in plain words and SpecStream builds it from the live web, one row per record with a source URL for each value, and can rerun it on a schedule. New accounts get $2 of free credit, which is 2,000 fast searches, with no card. Fast search is $1 per 1,000 calls at a 938 ms median. [Prices](https://specstream.ai/pricing)
+Describe what you need in plain words and SpecStream builds it from the live web, one row per record with a source URL for each value, and can rerun it on a schedule. New accounts get $2 of free credit, which is 2,000 fast searches, with no card. Fast search is $1 per 1,000 calls at a 938 ms median. The Monthly Pro Pass is $49 a month: 5,000 ready list rows a month across every list and $49 of API credit. [Prices](https://specstream.ai/pricing)
 
 * All lists: [specstream.ai/data](https://specstream.ai/data)
 * Moving from Tavily, Exa, Firecrawl or Bing: [specstream.ai/migrate](https://specstream.ai/migrate)
