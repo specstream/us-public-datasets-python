@@ -9,7 +9,7 @@ Clean Python recipes for the live public data lists of [SpecStream](https://spec
 | Startups funded on SEC Form D, 2026 | 6,066 | [/data/funded-startups](https://specstream.ai/data/funded-startups) |
 | SaaS subprocessors, company and vendor pairs | 73,153 company and vendor pairs | [/data/subprocessors](https://specstream.ai/data/subprocessors) |
 | US commercial building permits, $250K and up | 49,107 | [/data/commercial-permits](https://specstream.ai/data/commercial-permits) |
-| Expiring US federal prime contracts, 2026 to 2028 | 306,798 | [/data/expiring-contracts](https://specstream.ai/data/expiring-contracts) |
+| Expiring US federal prime contracts, 2026 to 2028 | 305,035 | [/data/expiring-contracts](https://specstream.ai/data/expiring-contracts) |
 
 Each recipe prints the list's live count first, so you always see today's number.
 
@@ -45,10 +45,16 @@ rows("/data/tenders", since="2026-11-01", max_cents=500)   # rows up to $5, curs
 
 ## Any other list
 
-Describe what you need in plain words and SpecStream builds it from the live web, one row per record with a source URL for each value, and can rerun it on a schedule. New accounts get $2 of free credit, which is 2,000 fast searches, with no card. Fast search is $1 per 1,000 calls at a 938 ms median. The Monthly Pro Pass is $49 a month: 5,000 ready list rows a month across every list and $49 of API credit. [Prices](https://specstream.ai/pricing)
+Describe what you need in plain words and SpecStream builds it from the live web, one row per record with a source URL for each value, and can rerun it on a schedule. New accounts get $2 of free credit, which is 2,000 fast searches, with no card. Fast search is $1 per 1,000 calls at a 937 ms median. The Monthly Pro Pass is $49 a month: 5,000 ready list rows a month across every list and $49 of API credit. [Prices](https://specstream.ai/pricing)
 
 * All lists: [specstream.ai/data](https://specstream.ai/data)
 * Moving from Tavily, Exa, Firecrawl or Bing: [specstream.ai/migrate](https://specstream.ai/migrate)
+
+## Free tools and open datasets
+
+* Free tools: [Dataset finder](https://specstream.ai/tools/dataset-finder), [VC investor finder](https://specstream.ai/tools/vc-investor-finder), [Global manufacturer finder](https://specstream.ai/tools/global-manufacturer-finder), [Global store locations finder](https://specstream.ai/tools/global-store-locations-finder), [SaaS tech churn tracker](https://specstream.ai/tools/saas-tech-churn-tracker)
+* Open datasets with a DOI on Zenodo: [US retail and commercial chain store locations 2026](https://zenodo.org/records/24808908), [Global retail and restaurant chain store locations in 11 countries](https://zenodo.org/records/24814024), [US federal expiring contracts and EU UK public tenders 2026](https://zenodo.org/records/24808928), [US Regulation Crowdfunding raises (SEC Form C)](https://zenodo.org/records/24814059), [US WARN Act layoff notices 2025 to 2026](https://zenodo.org/records/24814065), [Venture capital, private equity and hedge fund firms (SEC Form ADV)](https://zenodo.org/records/24814044), [Global industrial manufacturers and B2B suppliers 2026](https://zenodo.org/records/24808956)
+* Monthly plans: Starter $49, Growth $199, Scale $499 and Enterprise from $2,500, each fee paid back as API credit. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## License
 
